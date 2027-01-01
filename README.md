@@ -43,3 +43,9 @@ Try an empty category, a pinned post, a search with no matches, pagination and a
 Built by [Keron Rose](https://keronrose.com/) with AI-assisted development. [More projects](https://github.com/keronrose) · [Website case study](https://github.com/keronrose/keronrose-website)
 
 Code is GPL-2.0-or-later. Screenshots, branding and third-party material are shown for reference and excluded from the code license.
+
+## Try this walkthrough
+
+Open a long article, jump to a section and return to the list. Check that the active collection remains clear when a reader switches between a phone and a desktop.
+
+[More projects by Keron Rose](https://github.com/keronrose/keronrose) · [Digipreneur Network](https://github.com/keronrose/digipreneur-portfolio) · [Luna product tour](https://github.com/keronrose/luna)
